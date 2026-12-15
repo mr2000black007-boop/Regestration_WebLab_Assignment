@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  assignment2-app:
+    build: .
+    ports:
+      - "8081:80"
+    container_name: assignment2-registration
+    volumes:
+      - ./uploads:/var/www/html/uploads
+    restart: unless-stopped
